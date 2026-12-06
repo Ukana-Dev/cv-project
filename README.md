@@ -18,7 +18,7 @@ Data Science block of the Master Next Level Engineering (Hogeschool Utrecht).
 - OpenCV and NumPy
 
 Install with:
-    python3 -m pip install opencv-python numpy
+    python3 -m pip install -r requirements.txt
 
 ## How to run
     python3 webcam.py
